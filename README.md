@@ -3,6 +3,8 @@
 基于 Spring Boot 和 long polling 的 Telegram Bot 核心库。通过 `@BotController` 注册控制器，并用 `@ChatMapping`
 将消息或其他更新映射到处理方法。
 
+# boot 4.x 可以考虑尝试另一个项目[mmbots](https://github.com/itxve/mmbots.git)
+
 ## 通过 JitPack 引入
 
 先在 GitHub 仓库创建并推送一个 release tag（例如 `0.0.3`），然后在使用方项目中添加 JitPack 仓库和依赖。版本号使用实际发布的
